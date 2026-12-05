@@ -8,7 +8,7 @@ permalink: /rol
 
 ![Cartel provisional de las Jornadas de Rol CSI Badajoz](/assets/images/actividades/2026/rol/cartel.svg)
 
-El **sábado 26 de diciembre de 2026**, la Asociación Cultural CSI Badajoz organiza una jornada para disfrutar de juegos de rol y juegos sociales en el **Espacio para la Creación Joven (ECJ) de Almendralejo**, a partir de las **16:00**.
+El **sábado 26 de diciembre de 2026**, la Asociación Cultural CSI Badajoz organiza una jornada para disfrutar de juegos de rol y juegos sociales en la **Zona Joven (C/ Rafael Alberti 10), en Almendralejo**, a partir de las **16:00**.
 
 La jornada está **abierta a todo el mundo a partir de los 16 años**. Habrá **partidas organizadas** y también **partidas improvisadas**.
 
@@ -40,7 +40,7 @@ La participación en *Blood on the Clocktower*, *Dungeons & Dragons* y *Blade Ru
 
 ### Partidas espontáneas
 
-*2 Rooms and a Boom* e *Inhuman Conditions* se jugarán de forma improvisada cuando se formen grupos o haya personas interesadas entre quienes asistan a las jornadas.
+*2 Rooms and a Boom*, *Inhuman Conditions* y *Fiasco* se jugarán de forma improvisada cuando se formen grupos o haya personas interesadas entre quienes asistan a las jornadas.
 
 #### 2 Rooms and a Boom
 
@@ -54,3 +54,8 @@ La participación en *Blood on the Clocktower*, *Dungeons & Dragons* y *Blade Ru
 
 <img src="/assets/images/juegos/inhuman_conditions.webp" alt="Portada de Inhuman Conditions" width="220">
 
+#### Fiasco
+
+**3–5 jugadores · 30 minutos**
+
+<img src="/assets/images/juegos/fiasco.webp" alt="Portada de Fiasco" width="220">
