@@ -81,3 +81,76 @@ $selection-background-color: unquote("{{ site.selection.background_color }}");
 
 
 @import "yat";
+
+// Home banner typography and colors, tuned for the vineyard illustration.
+.page-banner-home .page-banner-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.page-banner-home .page-banner-inner .page-banner-default .page-banner-subheading {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+html[data-theme="light"] .page-banner-home .page-banner-inner {
+  color: #38281f;
+  text-shadow: 0 1px 2px rgba(255, 248, 231, 0.45);
+}
+
+html[data-theme="light"] .page-banner-home .page-banner-subheading {
+  color: #584235;
+}
+
+html[data-theme="dark"] .page-banner-home .page-banner-inner {
+  color: #fff3dc;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .page-banner-home .page-banner-subheading {
+  color: #f0dfc2;
+}
+
+html[data-scroll-status="top"][data-theme="light"] header.site-header-home.site-header-transparent {
+  .site-brand .site-brand-inner {
+    color: #38281f;
+  }
+
+  .site-nav .page-link {
+    font-weight: 600;
+    color: #fff7e8;
+    text-shadow: 0 1px 3px rgba(35, 18, 8, 0.9), 0 0 5px rgba(35, 18, 8, 0.65);
+  }
+
+  .site-nav .page-link:hover {
+    color: #ffdda0;
+  }
+
+  .site-nav .menu-icon > svg {
+    fill: #fff7e8;
+    filter: drop-shadow(0 1px 2px rgba(35, 18, 8, 0.9));
+  }
+}
+
+html[data-scroll-status="top"][data-theme="dark"] header.site-header-home.site-header-transparent {
+  .site-brand .site-brand-inner,
+  .site-nav .page-link {
+    color: #fff3dc;
+  }
+
+  .site-nav .page-link {
+    font-weight: 600;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+  }
+
+  .site-nav .menu-icon > svg {
+    fill: #fff3dc;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.75));
+  }
+}
+
+header.site-header-home .site-brand {
+  display: none;
+}

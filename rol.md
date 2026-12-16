@@ -1,6 +1,12 @@
 ---
 layout: about
-title: Jornadas de Rol 2026
+title: Jornadas Rol
+description: Jornadas de rol y juegos sociales en Almendralejo el sábado 26 de diciembre de 2026, desde las 16:00, en Zona Joven.
+image:
+  path: https://esportonludico.com/assets/images/actividades/2026/rol/promocional_jornadas_rol.png
+  width: 1200
+  height: 630
+  alt: Jornadas de Rol en Almendralejo el 26 de diciembre de 2026, con las portadas de seis juegos.
 permalink: /rol
 ---
 
@@ -59,3 +65,7 @@ La participación en *Blood on the Clocktower*, *Dungeons & Dragons* y *Blade Ru
 **3–5 jugadores · 30 minutos**
 
 <img src="/assets/images/juegos/fiasco.webp" alt="Portada de Fiasco" width="220">
+
+## Jornadas anteriores
+
+En 2024 celebramos una jornada de rol y rol en vivo en Almendralejo. [Consulta la información de aquella edición](/rol27diciembre.html).

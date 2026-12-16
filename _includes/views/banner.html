@@ -38,6 +38,27 @@
   </style>
   {%- endif -%}
 
+  {%- if banner_mobile_image or banner_mobile_height -%}
+  <style>
+    @media screen and (max-width: 600px) {
+      {%- if banner_mobile_image -%}
+      html .page-banner .page-banner-img > div:first-child {
+        background-image: url({{ banner_mobile_image }}) !important;
+      }
+      {%- endif -%}
+      {%- if banner_mobile_height -%}
+      html .page-banner {
+        height: {{ banner_mobile_height }};
+        min-height: {{ banner_mobile_height }};
+      }
+      html[data-scroll-status="top"] .page-banner {
+        height: {{ banner_mobile_height }};
+      }
+      {%- endif -%}
+    }
+  </style>
+  {%- endif -%}
+
   {%- if banner_opacity -%}
   <style>
     html .page-banner .page-banner-img > *:first-child {
@@ -63,7 +84,7 @@
     }
   </style>
   {%- endif -%}
-  <section class="page-banner">
+  <section class="page-banner{% if page.banner_class %} {{ page.banner_class | escape }}{% endif %}">
     <div class="page-banner-img">
       {%- if banner_video -%}
         <video

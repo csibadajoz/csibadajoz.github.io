@@ -8,6 +8,12 @@
   {% assign name = 'banner.image' %}
   {%- include functions.html func='get_value' -%}
   {% assign banner_image = return | relative_url %}
+  {% assign name = 'banner.mobile_image' %}
+  {%- include functions.html func='get_value' -%}
+  {% assign banner_mobile_image = return | relative_url %}
+  {% assign name = 'banner.mobile_height' %}
+  {%- include functions.html func='get_value' -%}
+  {% assign banner_mobile_height = return %}
 {%- else -%}
   {% assign banner_image = banner | relative_url %}
 {%- endif -%}
