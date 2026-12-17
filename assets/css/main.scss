@@ -81,3 +81,105 @@ $selection-background-color: unquote("{{ site.selection.background_color }}");
 
 
 @import "yat";
+
+// Home banner typography and colors, tuned for the vineyard illustration.
+.page-banner-home .page-banner-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.page-banner-home .page-banner-inner .page-banner-default .page-banner-subheading {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+html[data-theme="light"] .page-banner-home .page-banner-inner {
+  color: #54222b;
+  text-shadow: 0 1px 2px rgba(255, 248, 231, 0.35);
+}
+
+html[data-theme="light"] .page-banner-home .page-banner-subheading {
+  color: #fff3dc;
+  text-shadow: 0 1px 3px rgba(32, 18, 12, 0.9), 0 0 5px rgba(32, 18, 12, 0.65);
+}
+
+html[data-theme="dark"] .page-banner-home .page-banner-inner {
+  color: #fff3dc;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .page-banner-home .page-banner-subheading {
+  color: #f0dfc2;
+}
+
+html[data-scroll-status="top"][data-theme="light"] header.site-header-home.site-header-transparent {
+  .site-brand .site-brand-inner {
+    color: #54222b;
+  }
+
+  .site-nav .page-link {
+    font-weight: 600;
+    color: #fff7e8;
+    text-shadow: 0 1px 3px rgba(35, 18, 8, 0.9), 0 0 5px rgba(35, 18, 8, 0.65);
+  }
+
+  .site-nav .page-link:hover {
+    color: #ffdda0;
+  }
+
+  .site-nav .menu-icon > svg {
+    fill: #fff7e8;
+    filter: drop-shadow(0 1px 2px rgba(35, 18, 8, 0.9));
+  }
+}
+
+html[data-scroll-status="top"][data-theme="dark"] header.site-header-home.site-header-transparent {
+  .site-brand .site-brand-inner,
+  .site-nav .page-link {
+    color: #fff3dc;
+  }
+
+  .site-nav .page-link {
+    font-weight: 600;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+  }
+
+  .site-nav .menu-icon > svg {
+    fill: #fff3dc;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.75));
+  }
+}
+
+html[data-scroll-status="top"] header.site-header-home.site-header-transparent .site-nav .trigger {
+  background-color: rgba(62, 31, 33, 0.58);
+  border: 1px solid rgba(255, 243, 220, 0.28);
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(30, 13, 12, 0.2);
+  padding: 0 12px;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+@media screen and (max-width: 800px) {
+  html[data-scroll-status="top"] header.site-header-home.site-header-transparent .site-nav .trigger {
+    border-radius: 12px;
+    padding: 8px 0;
+  }
+
+  html[data-scroll-status="top"] header.site-header-home.site-header-transparent .site-nav .trigger .page-link {
+    margin: 0 16px;
+  }
+}
+
+header.site-header-home .site-brand {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+  html[data-theme="light"] .page-banner-home .page-banner-heading {
+    color: #fff3dc;
+    text-shadow: 0 1px 3px rgba(32, 18, 12, 0.9), 0 0 6px rgba(32, 18, 12, 0.75);
+  }
+}

@@ -10,7 +10,7 @@
   {%- assign header_transparent_class = "site-header-transparent" -%}
 {%- endif -%}
 
-<header class="site-header {{ header_transparent_class }}" role="banner">
+<header class="site-header {{ header_transparent_class }}{% if page.header_class %} {{ page.header_class | escape }}{% endif %}" role="banner">
 
   <div class="wrapper">
     <div class="site-header-inner">
